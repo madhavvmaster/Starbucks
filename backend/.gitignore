@@ -1,0 +1,63 @@
+# Dependencies
+node_modules/
+.pnp
+.pnp.js
+
+# Environment variables (Crucial: protects DB URIs, JWT secrets, API keys)
+.env
+.env.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# Build & compiled output (TypeScript, Babel, etc.)
+dist/
+build/
+out/
+
+# Testing & coverage reports
+coverage/
+.nyc_output/
+
+# Runtime data & local database files
+pids/
+*.pid
+*.seed
+*.pid.lock
+*.sock
+
+# Local user uploads (if storing files locally via Multer instead of S3/Cloudinary)
+uploads/
+temp/
+
+# Cache & temp files
+.npm
+.eslintcache
+.cache/
+*.tsbuildinfo
+
+# OS-generated files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE & editor folders
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
